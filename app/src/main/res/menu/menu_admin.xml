@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_dash" android:icon="@drawable/ic_home" android:title="Dashboard" />
+    <item android:id="@+id/nav_products" android:icon="@drawable/ic_box" android:title="Produk" />
+    <item android:id="@+id/nav_aorders" android:icon="@drawable/ic_list" android:title="Pesanan" />
+    <item android:id="@+id/nav_report" android:icon="@drawable/ic_chart" android:title="Laporan" />
+</menu>

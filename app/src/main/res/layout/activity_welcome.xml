@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="24dp">
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView android:layout_width="64dp" android:layout_height="64dp" android:layout_marginTop="56dp" android:background="@drawable/bg_logo" android:gravity="center" android:text="P" android:textColor="@color/white" android:textSize="30sp" android:textStyle="bold" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="28dp" android:text="Selamat datang" android:textColor="@color/ink" android:textSize="32sp" android:textStyle="bold" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:layout_marginBottom="28dp" android:text="Belanja kebutuhan hewan dan kelola toko dalam satu aplikasi." android:textColor="@color/gray" android:textSize="16sp" />
+            <LinearLayout android:id="@+id/points" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" />
+        </LinearLayout>
+    </ScrollView>
+    <com.google.android.material.button.MaterialButton android:id="@+id/btnStart" android:layout_width="match_parent" android:layout_height="56dp" android:text="Mulai" android:textAllCaps="false" />
+    <com.google.android.material.button.MaterialButton android:id="@+id/btnHave" style="@style/Widget.MaterialComponents.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="10dp" android:text="Saya sudah punya akun" android:textAllCaps="false" />
+    <TextView android:id="@+id/tvServer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:layout_marginTop="8dp" android:padding="8dp" android:text="Atur alamat server" android:textColor="@color/teal" android:textStyle="bold" />
+</LinearLayout>
