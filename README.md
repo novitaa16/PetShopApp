@@ -1,7 +1,7 @@
 
 
 Aplikasi toko online perlengkapan hewan peliharaan. Pelanggan berbelanja lewat aplikasi, admin mengelola produk, stok, dan pesanan.
-Dibuat dengan Java, XML, dan SQLite sesuai laporan "Perancangan ERD dan Database Aplikasi PetShop".
+Dibuat dengan Java, XML, PHP, dan MySQL (XAMPP). sesuai laporan "Perancangan ERD dan Database Aplikasi PetShop".
 
 
 ## Fitur 
@@ -19,4 +19,9 @@ Admin:
 - Kelola produk (tambah, ubah, hapus, stok)
 - Kelola pesanan (verifikasi pembayaran, input nomor resi, tandai selesai, batalkan)
 - Laporan penjualan (grafik batang 5 bulan, produk terlaris, ekspor CSV lewat menu bagikan)
+
+## Cara menjalankan
+1. Salin folder `petshop_api` ke `htdocs` XAMPP.
+2. Nyalakan Apache dan MySQL, lalu import `petshop.sql`.
+3. Jalankan aplikasi, lalu atur alamat server ke `http://IP-laptop/petshop_api/`.
 
